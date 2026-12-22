@@ -26,8 +26,7 @@
       "expo-notifications": ["./src/runtime/expo-notifications.ts"],
       "expo-av": ["./src/runtime/expo-av.ts"],
       "expo-haptics": ["./src/runtime/expo-haptics.ts"],
-      "expo-sensors": ["./src/runtime/expo-sensors.ts"],
-      "lucide-react-native": ["./src/runtime/lucide-react-native.ts"]
+      "expo-sensors": ["./src/runtime/expo-sensors.ts"]
     },
     "allowImportingTsExtensions": true,
     "noEmit": true
