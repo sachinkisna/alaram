@@ -1,0 +1,8 @@
+{
+  "name": "SmartWake Alarm",
+  "description": "Production-ready React Native & Expo alarm clock with wake-up missions, synthesized ringtones, sleep cycle calculator, and world clock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

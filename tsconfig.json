@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "types": ["vite/client"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": ["./*"],
+      "react-native": ["./src/runtime/react-native.tsx"],
+      "react-native-safe-area-context": ["./src/runtime/safe-area-context.tsx"],
+      "expo-router": ["./src/runtime/expo-router.tsx"],
+      "expo-status-bar": ["./src/runtime/expo-status-bar.tsx"],
+      "@react-native-async-storage/async-storage": ["./src/runtime/async-storage.ts"],
+      "expo-notifications": ["./src/runtime/expo-notifications.ts"],
+      "expo-av": ["./src/runtime/expo-av.ts"],
+      "expo-haptics": ["./src/runtime/expo-haptics.ts"],
+      "expo-sensors": ["./src/runtime/expo-sensors.ts"],
+      "lucide-react-native": ["./src/runtime/lucide-react-native.ts"]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "exclude": ["dist", "babel.config.js"]
+}
